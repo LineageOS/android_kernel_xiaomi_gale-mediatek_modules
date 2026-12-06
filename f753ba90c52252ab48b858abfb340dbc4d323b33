@@ -16,6 +16,24 @@
       "message": "Just fix the path",
       "revId": "f753ba90c52252ab48b858abfb340dbc4d323b33",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1051572_8ef79db5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24442
+      },
+      "writtenOn": "2026-12-06T20:53:22Z",
+      "side": 1,
+      "message": "During this https://review.lineageos.org/c/LineageOS/android_kernel_xiaomi_gale-mediatek_modules/+/517688/1",
+      "parentUuid": "72dd31bd_f7e5c7fb",
+      "revId": "f753ba90c52252ab48b858abfb340dbc4d323b33",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
